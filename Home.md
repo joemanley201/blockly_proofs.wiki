@@ -20,3 +20,12 @@ Issues to be resolved:
 
 Next meeting on Thursday Jan 21 at 5:30 PM
 (No meeting on January 18th due to the Holiday)
+
+###January 21 meeting
+Implemented a new blockly element, FieldHTML, that creates a new SVG foreignObject as a block. 
+
+Some modification to core Blockly files may be necessary for this implementation to allow custom HTML value.
+
+Issues to be resolved:
+- Add custom inline HTML for the new block, to support any HTML
+- Load HTML into a hidden part of the webpage to automatically figure out the width and height of the element for the FieldHTML block
