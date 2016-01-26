@@ -29,3 +29,4 @@ Some modification to core Blockly files may be necessary for this implementation
 Issues to be resolved:
 - Add custom inline HTML for the new block, to support any HTML
 - Load HTML into a hidden part of the webpage to automatically figure out the width and height of the element for the FieldHTML block
+- Possible method for MathJax implementation: Load math symbol text as hidden text, as specified above, then let MathJax convert the text into aesthetically pleasing AsciiMath, and then copy that text into the blocks when needed.
