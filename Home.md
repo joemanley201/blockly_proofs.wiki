@@ -51,3 +51,5 @@ Hi Joe,
 Either method is fine by me. However, what we want is a little more than just formulas. We need a mix of text and formulas, and we need multi-line tex. Ideally, we want support for markdown for defining the content of a block.
 
 ##Resolution
+1. Trying to check if custom HTML can be injected as foreign object into Blockly
+2. Trying to check if the SVG rendered from MathJax can be converted into equivalent PNG
