@@ -30,3 +30,24 @@ Issues to be resolved:
 - Add custom inline HTML for the new block, to support any HTML
 - Load HTML into a hidden part of the webpage to automatically figure out the width and height of the element for the FieldHTML block
 - Possible method for MathJax implementation: Load math symbol text as hidden text, as specified above, then let MathJax convert the text into aesthetically pleasing AsciiMath, and then copy that text into the blocks when needed.
+
+###Email Conversation with Yoav
+Hi Yoav
+We had a question regarding the display of math expressions on blockly.
+We are trying to enhance blockly to support the display of mathematical expressions. There are two ways to do it:
+1. Enhance blockly and create another type of block to display mathematical expressions.
+2. Generate images for the mathematical expressions and display them as images on blockly.
+
+Can you please tell me if the second option would be comfortable for the user if in case we are not able to implement the first option ?
+
+Regarding the markdown, we are building a markdown generator which generates a text file which is them parsed and equivalent blocks are generated. Attached a screenshot for reference. This would make it easy for the instructor to add different blocks based on proofs.
+
+Please do let us know your thoughts.
+
+
+Yoav:
+Hi Joe,
+
+Either method is fine by me. However, what we want is a little more than just formulas. We need a mix of text and formulas, and we need multi-line tex. Ideally, we want support for markdown for defining the content of a block.
+
+##Resolution
