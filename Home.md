@@ -1,4 +1,11 @@
-##Resolution
+###Processing LaTeX
+Finding it difficult to process or parse LaTex.
+Need to figure out a way to extract information from the .Tex file
+
+###Meeting with Yoav
+Fixed that the mardown will be LaTex
+
+###Resolution
 1. Trying to check if custom HTML can be injected as foreign object into Blockly
 2. Trying to check if the SVG rendered from MathJax can be converted into equivalent PNG
 
